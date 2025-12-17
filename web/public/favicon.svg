@@ -1,0 +1,21 @@
+<svg width="32" height="32" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Horloge Chrona - Favicon -->
+  <g id="clock-icon">
+    <!-- Cercle extérieur avec arc manquant (style Chrona) -->
+    <path d="M 20 60 A 40 40 0 1 1 60 20" 
+          stroke="#22d3ee" 
+          stroke-width="8" 
+          stroke-linecap="round" 
+          fill="none"/>
+    
+    <!-- Aiguilles de l'horloge -->
+    <line x1="60" y1="60" x2="60" y2="35" 
+          stroke="#22d3ee" 
+          stroke-width="6" 
+          stroke-linecap="round"/>
+    <line x1="60" y1="60" x2="75" y2="75" 
+          stroke="#22d3ee" 
+          stroke-width="6" 
+          stroke-linecap="round"/>
+  </g>
+</svg>

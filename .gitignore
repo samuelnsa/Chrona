@@ -1,0 +1,53 @@
+# Gitignore for React Native
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage
+
+# Dependencies
+node_modules/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# React Native
+ios/Pods/
+android/.gradle/
+android/build/
+android/app/debug/
+android/app/release/
+
+# Metro
+.metro-health-check*
+
+# Bundle artifacts
+*.jsbundle
+
+# Testing
+junit.xml
+coverage/
+.nyc_output/
+
+# yarn
+.yarn-integrity
+
+# Temporary files
+*.tmp
+.env.local

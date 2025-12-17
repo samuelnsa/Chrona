@@ -1,0 +1,122 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient principal cyan brillant -->
+    <linearGradient id="mainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#67e8f9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#22d3ee;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient inversé pour contraste -->
+    <linearGradient id="accentGradient" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#5eead4;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2dd4bf;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14b8a6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Glow radial doux -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.5" />
+      <stop offset="70%" style="stop-color:#22d3ee;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#22d3ee;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Filtre pour effet de lueur -->
+    <filter id="glow-filter" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Halo de fond -->
+  <circle cx="60" cy="60" r="50" fill="url(#glow)" opacity="0.7"/>
+  
+  <!-- Cercles orbitaux dynamiques (style futuriste) -->
+  <g opacity="0.3">
+    <!-- Orbite extérieure -->
+    <circle cx="60" cy="60" r="45" stroke="url(#mainGradient)" stroke-width="1.5" fill="none" stroke-dasharray="5 10">
+      <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Orbite moyenne -->
+    <circle cx="60" cy="60" r="38" stroke="url(#accentGradient)" stroke-width="1" fill="none" stroke-dasharray="3 8">
+      <animateTransform attributeName="transform" type="rotate" from="360 60 60" to="0 60 60" dur="15s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Lettre "C" stylisée - Design moderne et géométrique -->
+  <path d="M 75 30 A 25 25 0 1 0 75 90" 
+        stroke="url(#mainGradient)" 
+        stroke-width="8" 
+        stroke-linecap="round" 
+        fill="none"
+        filter="url(#glow-filter)"/>
+  
+  <!-- Arc interne pour effet 3D -->
+  <path d="M 70 37 A 18 18 0 1 0 70 83" 
+        stroke="currentColor" 
+        stroke-width="3" 
+        stroke-linecap="round" 
+        fill="none"
+        opacity="0.5"/>
+  
+  <!-- Segments temporels (style horloge futuriste) -->
+  <g id="time-segments" opacity="0.6">
+    <!-- Segment 12h -->
+    <line x1="60" y1="20" x2="60" y2="28" stroke="url(#mainGradient)" stroke-width="3" stroke-linecap="round"/>
+    <!-- Segment 3h -->
+    <line x1="100" y1="60" x2="92" y2="60" stroke="url(#mainGradient)" stroke-width="3" stroke-linecap="round"/>
+    <!-- Segment 6h -->
+    <line x1="60" y1="100" x2="60" y2="92" stroke="url(#mainGradient)" stroke-width="3" stroke-linecap="round"/>
+    <!-- Segment 9h -->
+    <line x1="20" y1="60" x2="28" y2="60" stroke="url(#mainGradient)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Points diagonaux intermédiaires -->
+  <g id="diagonal-marks" opacity="0.4">
+    <circle cx="77" cy="43" r="2" fill="currentColor"/>
+    <circle cx="77" cy="77" r="2" fill="currentColor"/>
+    <circle cx="43" cy="77" r="2" fill="currentColor"/>
+    <circle cx="43" cy="43" r="2" fill="currentColor"/>
+  </g>
+  
+  <!-- Centre cristallin (point focal) -->
+  <circle cx="60" cy="60" r="8" fill="url(#mainGradient)" opacity="0.9" filter="url(#glow-filter)"/>
+  <circle cx="60" cy="60" r="4" fill="currentColor" opacity="0.6"/>
+  
+  <!-- Aiguille stylisée - Design moderne -->
+  <g id="needle" filter="url(#glow-filter)">
+    <line x1="60" y1="60" x2="60" y2="32" 
+          stroke="currentColor" 
+          stroke-width="4" 
+          stroke-linecap="round"
+          opacity="0.95"/>
+    <polygon points="60,32 57,38 63,38" fill="currentColor" opacity="0.95"/>
+  </g>
+  
+  <!-- Particules orbitales animées -->
+  <g id="particles">
+    <circle cx="85" cy="35" r="2" fill="url(#accentGradient)" opacity="0.7">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="35" cy="85" r="2" fill="url(#accentGradient)" opacity="0.7">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="85" cy="85" r="1.5" fill="currentColor" opacity="0.5">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 60 60" to="0 60 60" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Accent lumineux (flash) -->
+  <circle cx="52" cy="52" r="2" fill="#ffffff" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
